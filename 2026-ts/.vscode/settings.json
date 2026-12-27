@@ -1,0 +1,7 @@
+{
+  "js/ts.tsdk.path": "node_modules/typescript",
+  "nodejs-testing.extensions": [
+    { "extensions": ["mjs", "cjs", "js", "mts", "cts", "ts"], "parameters": [] }
+  ],
+  "nodejs-testing.nodejsPath": "/Users/smerrill/.nvm/versions/node/v26.15.1/bin/node"
+}
